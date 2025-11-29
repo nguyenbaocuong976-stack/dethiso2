@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập 34 - Kiểm Tra Trắc Nghiệm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NPC | QUIZ</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="quiz-section">
+            <h1>Kiểm Tra Trắc Nghiệm HTML, CSS, Javascript</h1>
+            <form id="quizForm">
+                <div class="question-group">
+                    <p><strong>1. Thẻ HTML5 ngữ nghĩa nào dùng để định nghĩa khu vực điều hướng?</strong></p>
+                    <label><input type="radio" name="q1" value="A"> &lt;section&gt;</label>
+                    <label><input type="radio" name="q1" value="B"> &lt;nav&gt;</label>
+                    <label><input type="radio" name="q1" value="C"> &lt;main&gt;</label>
+                </div>
+
+                <div class="question-group">
+                    <p><strong>2. Thuộc tính CSS nào được dùng để tạo hiệu ứng Glassmorphism?</strong></p>
+                    <label><input type="radio" name="q2" value="A"> filter: blur()</label>
+                    <label><input type="radio" name="q2" value="B"> backdrop-filter: blur()</label>
+                    <label><input type="radio" name="q2" value="C"> opacity</label>
+                </div>
+
+                <div class="question-group">
+                    <p><strong>3. API JavaScript nào dùng để phát hiện một phần tử có đang nằm trong viewport không?</strong></p>
+                    <label><input type="radio" name="q3" value="A"> Mutation Observer</label>
+                    <label><input type="radio" name="q3" value="B"> Resize Observer</label>
+                    <label><input type="radio" name="q3" value="C"> Intersection Observer</label>
+                </div>
+                
+                <button type="submit" id="submitQuiz">Nộp Bài & Xem Kết Quả</button>
+            </form>
+            
+            <div id="quizResultArea" style="margin-top: 30px;"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentYearQuiz"></span> Quiz | 231A010778</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

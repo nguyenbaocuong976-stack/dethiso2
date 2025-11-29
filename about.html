@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Nguyễn Bảo Cường</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NPC | ABOUT</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="bai01.html">Bài tập 01</a></li>
+                <li><a href="bai02.html">Bài tập 02</a></li>
+                <li><a href="bai03.html">Bài tập 03</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about-me">
+            <h1>Về Tôi - Nguyễn Bảo Cường</h1>
+            
+            <div class="profile-summary">
+                <img src="images/avatar.png" alt="Ảnh cá nhân với CSS Filter" class="profile-avatar">
+                <div class="details">
+                    <p><strong>Họ và Tên:</strong> Nguyễn Bảo Cường</p>
+                    <p><strong>Ngày Sinh:</strong> [20/04/2005]</p>
+                    <p><strong>MSSV:</strong> 231A010778</p>
+                </div>
+            </div>
+
+            <div class="hobbies-container">
+                <h2>Danh Sách Sở Thích</h2>
+                <ul id="hobby-list">
+                    <li data-hobby-desc="Tạo ra giao diện người dùng đẹp mắt và tối ưu.">Lập trình Web Front-end</li>
+                    <li data-hobby-desc="Khám phá các vùng đất mới, học hỏi văn hóa địa phương.">Du lịch Bụi</li>
+                    <li data-hobby-desc="Nâng cao sức khỏe và sự tập trung thông qua các trò chơi chiến thuật.">Chơi Game chiến thuật</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="video-embed">
+            <h2>Video Tham Khảo: Lập Trình Web Cơ Bản</h2>
+            <iframe width="100%" height="500" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentYearAbout"></span> Nguyễn Bảo Cường</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
